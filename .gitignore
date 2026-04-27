@@ -1,0 +1,15 @@
+au/
+tp/
+mpj_data.csv
+!model.csv
+*.db
+*.class
+.vscode/
+.idea/
+*.log
+*.tmp
+*.jar
+run.bat
+docs/
+openjfx-26_windows-x64_bin-sdk
+*.txt
